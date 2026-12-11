@@ -1,5 +1,10 @@
-credits: SETU Computing and Mathematics
-icon:
-  type: material-symbols:account-tree-outline
-  color: "2D7FF9"
+credits: Indrakshi Dey
+auth: 1
+labStepsAutoNumber: true
+ignorepin: 1213
+ignore: ""
+slack: https://setu-aiml-sw-eng.slack.com/archives/C0BUXC1NDUN
+llm: 2
 lightboxpdf: true
+whitelist: 1
+
